@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OSN Kebumian – Persiapan OSK 2027</title>
+<meta name="description" content="Website belajar persiapan OSN Kebumian tingkat kabupaten/kota (OSK): materi interaktif, simulasi, bank soal, jadwal, dan estimasi peluang lolos OSP.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌏</text></svg>">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#/">🌏 <b>OSN Kebumian</b><span>OSK 2027</span></a>
+  <nav class="nav">
+    <a href="#/">Beranda</a><a href="#/latihan">Latihan</a><a href="#/simulasi">Simulasi</a><a href="#/dashboard">Dashboard</a><a href="#/jadwal">Jadwal</a><a href="#/peluang">Peluang</a><a href="#/pengaturan" title="Data & pengaturan">⚙️</a>
+  </nav>
+  <div id="hud" class="hud"></div>
+</header>
+<div id="warn" class="warnbar"></div>
+<main id="view"><noscript>Website ini membutuhkan JavaScript.</noscript></main>
+<aside id="guide" class="guide-panel"></aside>
+<button class="guide-fab" onclick="document.body.classList.toggle('guide-open')" aria-label="Buka guide">🧭</button>
+<div id="toasts"></div>
+<footer class="foot">Materi diolah dari Diktat OSN Kebumian (M. Hanif Affan Yusron) & silabus OSN 2026 (Puspresnas). Soal OSK 2025 © Puspresnas, Kemendikdasmen. Progres tersimpan hanya di browsermu.</footer>
+
+<script src="js/util.js"></script>
+<script src="js/store.js"></script>
+<script src="js/data-chapters.js"></script>
+<script src="js/bank/osk2025.js"></script>
+<script src="js/bank/g01.js"></script>
+<script src="js/content/g01.js"></script>
+<script src="js/guide/g01.js"></script>
+<script src="js/sims/g01.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/quiz.js"></script>
+<script src="js/schedule.js"></script>
+<script src="js/chance.js"></script>
+<script src="js/guide.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
