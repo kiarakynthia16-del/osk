@@ -215,3 +215,10 @@ details > summary { cursor: pointer; }
   main { padding: 12px; }
 }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+
+/* sim kit */
+.sort-card { background: var(--bg3); border: 1px solid var(--line); border-radius: 12px; padding: 14px; margin: 8px 0; font-size: 1.05rem; font-weight: 600; }
+.sort-bins .chip { padding: 8px 14px; } .chip:disabled { opacity: .55; cursor: default; } .chip.on:disabled { opacity: 1; border-color: var(--ok); }
+.order-list { padding-left: 24px; } .order-list li { background: var(--bg3); border: 1px solid var(--line); border-radius: 10px; padding: 6px 10px; margin: 5px 0; }
+.order-list li > span:first-child { display: inline-block; max-width: calc(100% - 90px); } .order-list .ob { float: right; display: flex; gap: 4px; } .order-list .chip { padding: 1px 9px; }
+.order-list li.ok { border-color: var(--ok); } .order-list li.bad { border-color: var(--bad); }
